@@ -103,6 +103,17 @@ textarea {
   resize: vertical;
 }
 
+.card{
+  display: inline-block;
+  padding: .18rem .6rem;
+  border-radius: 1rem;
+  background: #e1f3eb;
+  color: #16533f;
+  font-size: .78rem;
+  font-weight: 700;
+}
+
+
 button {
   width: 100%;
   margin-top: 1rem;
